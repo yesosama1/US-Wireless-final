@@ -1,0 +1,29 @@
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:linear-gradient(180deg,#0b1220,#050a14);
+color:#fff;
+text-align:center;
+}
+.top{padding:40px 20px;}
+.tag{color:#9db4ff;}
+.hero{padding:40px 20px;}
+.services, .contact{padding:30px 20px;}
+ul{list-style:none;padding:0;}
+li{margin:10px 0;}
+.btn{
+display:inline-block;
+margin:10px;
+padding:12px 18px;
+border-radius:8px;
+background:#6ea8ff;
+color:#000;
+text-decoration:none;
+font-weight:bold;
+}
+.btn.ghost{
+background:transparent;
+border:1px solid #6ea8ff;
+color:#6ea8ff;
+}
+footer{padding:20px;color:#888;}
